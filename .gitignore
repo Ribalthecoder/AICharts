@@ -1,0 +1,56 @@
+# dependencies
+node_modules/
+
+# env secrets
+.env
+.env.*
+!.env.example
+
+# Expo / React Native
+.expo/
+.expo-shared/
+.web-build/
+
+# builds
+dist/
+build/
+out/
+android/build/
+ios/build/
+
+# caches
+.cache/
+.bundle/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android / Gradle
+android/.gradle/
+android/app/build/
+android/build/
+
+# Keystores (never commit)
+*.keystore
+android/app/debug.keystore
+
+# iOS build junk
+ios/build/
+ios/Pods/
+ios/DerivedData/
+*.xcuserstate
+
+# Metro / RN caches
+*.log
+
+# iOS local env
+ios/.xcode.env
